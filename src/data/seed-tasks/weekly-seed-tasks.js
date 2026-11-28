@@ -84,7 +84,7 @@ export const WEEKLY_SEED_TASKS = {
     {
       title: 'Financial stewardship check-in',
       priority: 'medium',
-      tags: ['weekly', 'financial', 'zakah', 'cadence:weekly'],
+      tags: ['weekly', 'financial', 'zakah', 'cadence:weekly', 'level:core'],
       subtasks: [
         { title: 'Review spend vs. budget; surface any anomaly' },
         { title: 'Log any sadaqah or zakah movement for the week' },
