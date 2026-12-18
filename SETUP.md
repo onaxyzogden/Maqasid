@@ -3,7 +3,7 @@
 You do every step here yourself, in your own Supabase account. Claude never
 creates accounts or handles keys. About 20 minutes.
 
-Nothing here changes the live site at maqasid.ogden.ag: the deploy workflow
+Nothing here changes the live site at mios.connectionbeforedirection.ca: the deploy workflow
 builds with both switches off, so it stays guest-only until you choose
 otherwise. Use the existing MIOS project (the one that held `mios-snapshots`).
 
@@ -40,7 +40,7 @@ link alone. The code is 6 to 10 digits depending on the project, and the app tak
 
 ## 3. Where sign-in links may go
 **Authentication → URL Configuration**:
-- **Site URL**: `https://maqasid.ogden.ag`
+- **Site URL**: `https://mios.connectionbeforedirection.ca`
 - **Redirect URLs**: add `http://localhost:5173` and `http://localhost:4173`
 
 The phone check (step 6) signs in with the code, so it needs no link address.
